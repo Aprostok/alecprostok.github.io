@@ -1,0 +1,27 @@
+# Credential and data files (contain sensitive tokens)
+accounts.json
+info.json
+tasks.json
+proxies.json
+reservations.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

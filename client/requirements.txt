@@ -1,0 +1,5 @@
+APScheduler==3.10.4
+click==8.1.7
+inquirer==3.2.5
+requests==2.32.3
+capsolver==1.0.7
